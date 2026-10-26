@@ -4,14 +4,20 @@ How do locally driven particles and chemical reactions generate motion, stresses
 
 ## Physical foundations and collective motion
 
-- **Vicsek model** - Constant-speed particles align with their neighbors under angular noise. Simulations show a transition between disordered motion and collective transport as noise and density vary. [Vicsek et al. 1995](<https://arxiv.org/abs/cond-mat/0611743> "Novel Type of Phase Transition in a System of Self-Driven Particles; Phys. Rev. Lett.").
+- **Vicsek model** - Constant-speed particles align locally under noise. Later work finds a discontinuous transition through dense traveling bands in a disordered gas. Fluctuations select this microphase separation, unlike bulk separation in the active Ising model. [Vicsek et al. 1995](<https://arxiv.org/abs/cond-mat/0611743> "Novel Type of Phase Transition in a System of Self-Driven Particles; Phys. Rev. Lett."), [Grégoire and Chaté 2004](<https://arxiv.org/abs/cond-mat/0401208v1> "Onset of Collective and Cohesive Motion; Phys. Rev. Lett."), [Solon et al. 2015](<https://arxiv.org/abs/1406.6088v3> "From Phase to Microphase Separation in Flocking Models: The Essential Role of Nonequilibrium Fluctuations; Phys. Rev. Lett.").
+    - **Vicsek phase coexistence** - Continuous-time simulations find several phase-separation regimes and split the coexistence region in two. Ordered liquid coexists steadily or intermittently with bands. Part of the ordered-liquid region is metastable. [Duan et al. 2026](<https://arxiv.org/abs/2610.26569v1> "Phase Diagram of the Two-Dimensional Vicsek Model; arXiv"), [Duan et al. 2026](<https://arxiv.org/abs/2610.26561v1> "Coexistence phase of the two-dimensional Vicsek model; arXiv").
 - **Active-matter hydrodynamics** - Reviews theories connecting local energy consumption to collective motion, stresses and instabilities. Distinguishes polar and nematic order and systems with or without momentum-conserving fluid coupling. [Marchetti et al. 2013](<https://arxiv.org/abs/1207.2929> "Hydrodynamics of soft active matter; Rev. Mod. Phys.").
 - **Colloidal flocks** - Electrically driven microscopic rollers develop collective directed motion in confined racetracks. Experiments and interaction modeling connect hydrodynamic coupling to flocks at low density and a polar liquid at higher density. [Bricard et al. 2013](<https://arxiv.org/abs/1311.2017> "Emergence of macroscopic directed motion in populations of motile colloids; Nature").
+- **Active nematic tissue defects** - In cultured epithelial sheets, defects in cell alignment concentrate compressive stress before cell death and extrusion. Patterned confinement moves the defects and extrusion hotspots, linking tissue geometry to cell removal. [Saw et al. 2017](<https://pmc.ncbi.nlm.nih.gov/articles/PMC5439518/> "Topological defects in epithelia govern cell death and extrusion; Nature").
 
 ## Chemical motion and division
 
 - **Self-propelled oil droplets** - Hydrolysis of supplied precursor creates surfactant gradients and flow that sustain droplet movement. Experiments also show directional motion in chemical gradients, coupling chemical fuel to locomotion. [Hanczyc et al. 2007](<https://doi.org/10.1021/ja0706955> "Fatty Acid Chemistry at the Oil−Water Interface: Self-Propelled Oil Droplets; JACS"); [video](<https://pubs.acs.org/doi/10.1021/ja0706955#supplementary-material>).
 - **Active droplets** - Theory and simulations show that externally fueled chemical reactions can sustain droplets and destabilize their shape into division. Provides a compartment-growth mechanism without a lipid membrane. [Zwicker et al. 2017](<https://www.pks.mpg.de/fileadmin/user_upload/MPIPKS/group_pages/BiologicalPhysics/juelicher/Highlights_2017/GaDoADPaMfP2017.pdf> "Growth and division of active droplets provides a model for protocells; Nat. Phys.").
+
+## Active membranes
+
+- **Active membrane deformations** - Motor-driven microtubule bundles inside lipid vesicles generate large, travelling membrane deformations. Experiments and simulations connect bundle forces to shape fluctuations; activity lasts about an hour with supplied ATP. [Sciortino et al. 2025](<https://pmc.ncbi.nlm.nih.gov/articles/PMC12084157/> "Active membrane deformations of a minimal synthetic cell; Nature Physics").
 
 ## Open questions
 
